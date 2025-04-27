@@ -4,6 +4,24 @@ resource "kubernetes_namespace" "argocd" {
   }
 }
 
+resource "kubernetes_namespace" "team1" {
+  metadata {
+    name = "team1"
+  }
+}
+
+resource "kubernetes_namespace" "team2" {
+  metadata {
+    name = "team2"
+  }
+}
+
+resource "kubernetes_namespace" "team3" {
+  metadata {
+    name = "team3"
+  }
+}
+
 resource "helm_release" "argocd" {
   name       = "test-argo-cd"
   namespace  = "argocd"
@@ -14,7 +32,7 @@ resource "helm_release" "argocd" {
   # https://github.com/argoproj/argo-helm/blob/main/charts/argo-cd/values.yaml
   set = [
     {
-      name = "configs.params.server.insecure"
+      name  = "configs.params.server.insecure"
       value = "true"
     },
     {

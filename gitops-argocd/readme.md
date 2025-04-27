@@ -1,5 +1,7 @@
 # Argo CD
 
+https://learn.kodekloud.com/user/courses/gitops-with-argocd
+
 ## Resources to set up argocd
 
 http://github.com/argoproj/argo-cd/releases
@@ -17,3 +19,7 @@ k edit svc argocd-server -n argocd # change ClusterIP to NodePort, add nodePort 
 # get secret
 k get secret -n argocd argocd-initial-admin-secret -o jsonpath='{.data.password}' | base64 -d
 ```
+
+# Additional Resources
+
+https://akuity.io/blog/yet-another-take-on-integrating-terraform-with-argo-cd

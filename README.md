@@ -1,6 +1,8 @@
 # KodeCloud
 
-https://learn.kodekloud.com/user/courses/gitops-with-argocd
+KodeCloud is an online learning platform for anything Devops
 
-https://akuity.io/blog/yet-another-take-on-integrating-terraform-with-argo-cd
+---
 
+> **Table of Contents**:
+* [GitOps with Argo CD](./gitops-argocd/readme.md)

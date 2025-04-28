@@ -15,3 +15,13 @@ Open a browser and go to `localhost:8080`
 
 * username: admin
 * password: whatever you got from secret output from above
+
+
+# Delete argocd
+
+```sh
+terraform destroy # then type yes
+
+# clean up leftover resources
+kubectl get crd -oname | grep --color=never 'argoproj' | xargs kubectl delete
+```

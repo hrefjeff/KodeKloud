@@ -66,4 +66,3 @@ initiatives:
 
 # 3. Administer Azure Resources
 
-

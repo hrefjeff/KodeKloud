@@ -51,4 +51,19 @@ Enable SSPR and set up authenticator app as one of the authentication methods.
 
 Make it easier on yourself with multi tenants by changing the theme
 
-##
+# 2. Governance
+
+policy examples:
+* require tags
+* require  tags
+* allow locations
+
+initiatives:
+* a collection of policies that can be assigned to a scope
+* such as fedramp compliant
+
+
+
+# 3. Administer Azure Resources
+
+

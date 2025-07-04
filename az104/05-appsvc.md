@@ -12,3 +12,15 @@ App Service Plan abstracts much of the infrastructure management for you. The cl
 | Storage/Network/Compute  | Linux App Service Plan  |
 
 App service is the application. App service plan is the infrastructure. 
+
+Max backup for app service is 4GB. Azure Backup is going to need to be used after that limit is exceeded.
+
+Basic doesn't provide autoscaling. Standard (up to 5) and above are supported.
+
+# Container apps
+
+Container instances - single container.
+
+Container groups - a grouping of containers (like docker compose) Best used for containers that need stuff like side cars
+
+Container apps - simplified alternative to AKS. 

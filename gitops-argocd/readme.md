@@ -23,7 +23,7 @@ k port-forward -n argocd svc/$SVC_NAME 8080:8080
 k edit svc $SVC_NAME -n $NAMESPACE # change ClusterIP to NodePort, add nodePort to ports section
 
 # get secret
-k get secret -n $NAMESPACE argocd-initial-admin-secret -o jsonpath='{.data.password}' | base64 -d
+k get secret -n $NAMESPACE argocd-initial-admin-secret -o jsonpath='{.data.password}' | base64 -d ; echo
 
 # # change back to clusterip
 # kubectl patch svc $SVC_NAME -n argocd -p '{"spec": {"type": "ClusterIP"}}'
